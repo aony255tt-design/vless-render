@@ -1,0 +1,7 @@
+{
+  "name": "vless-render",
+  "version": "1.0.0",
+  "type": "commonjs",
+  "main": "server.js",
+  "dependencies": { "ws": "^8.18.0" }
+}
